@@ -51,13 +51,19 @@ Key sections:
 
 - ODK Stata package `odkmeta` (from IPA): "Create a do-file to import ODK data", https://github.com/PovertyAction/odkmeta
 
+- IPA repositories:
+
+  - https://github.com/PovertyAction/odkmergerepeats
+
+  - https://github.com/PovertyAction/transcribe_survey
+
 # SurveyCTO
 
 - SurveyCTO docs: https://docs.surveycto.com/
 
   -  SurveyCTO documentation on using Stata: https://docs.surveycto.com/05-exporting-and-publishing-data/01-overview/11.using-stata.html
 
-- IPA repositories and guidlines:
+- IPA has several repositories and other resources relevant to SurveyCTO. See https://github.com/orgs/PovertyAction/repositories for all IPA repositories. A few of the SurveyCTO-specific items:
 
   - [SurveyCTO templates](https://github.com/PovertyAction/SurveyCTO-Templates): "IPA's templates based on SurveyCTO's CATI Starter kit", https://github.com/PovertyAction/SurveyCTO-Templates
 
