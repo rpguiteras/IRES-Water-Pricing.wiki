@@ -53,8 +53,14 @@ Key sections:
 
 # SurveyCTO
 
-- IPA repositories:
+- SurveyCTO docs: https://docs.surveycto.com/
 
-  - [SurveyCTO templates](https://github.com/PovertyAction/SurveyCTO-Templates): https://github.com/PovertyAction/SurveyCTO-Templates
+  -  SurveyCTO documentation on using Stata: https://docs.surveycto.com/05-exporting-and-publishing-data/01-overview/11.using-stata.html
+
+- IPA repositories and guidlines:
+
+  - [SurveyCTO templates](https://github.com/PovertyAction/SurveyCTO-Templates): "IPA's templates based on SurveyCTO's CATI Starter kit", https://github.com/PovertyAction/SurveyCTO-Templates
 
   - [ipacheckscto](https://github.com/PovertyAction/ipacheckscto): "Stata command for checking best practices in a SurveyCTO xlsform", https://github.com/PovertyAction/ipacheckscto
+
+  - [SurveyCTO split](https://povertyaction.github.io/guides/cleaning/rawdatamanagement/selectmultiple/) https://povertyaction.github.io/guides/cleaning/rawdatamanagement/selectmultiple/
