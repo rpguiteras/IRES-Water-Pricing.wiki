@@ -16,3 +16,8 @@ _(So there should be a Sixth Round coming soon?)_
 > 12,288 households from 768 Enumeration Areas were selected. Due to COVID-19, 51 Enumeration Areas were unable to be visited at the end of the 12-month fieldwork period. Due to this, the final response rate was 93 percent.
 
 _(So about 11,400 HH in 717 EAs)_
+
+Survey forms, reports, technical documents, enumerator manuals
+
+https://microdata.worldbank.org/index.php/catalog/3818/related-materials
+
