@@ -61,7 +61,9 @@ Key sections:
 
 - SurveyCTO docs: https://docs.surveycto.com/
 
-  -  SurveyCTO documentation on using Stata: https://docs.surveycto.com/05-exporting-and-publishing-data/01-overview/11.using-stata.html
+  -  Using Stata: https://docs.surveycto.com/05-exporting-and-publishing-data/01-overview/11.using-stata.html
+
+  - Integrating with Stata: https://docs.surveycto.com/05-exporting-and-publishing-data/02-exporting-data-with-surveycto-desktop/06.using-stata.html
 
 - IPA has several repositories and other resources relevant to SurveyCTO. See https://github.com/orgs/PovertyAction/repositories for all IPA repositories. A few of the SurveyCTO-specific items:
 
