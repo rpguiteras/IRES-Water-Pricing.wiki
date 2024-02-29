@@ -45,6 +45,8 @@ Key sections:
 
   - See especially "Getting Started" page, which links to information on how to set up your own free server: https://docs.getodk.org/getting-started/
 
+- `ruODK' R client to access and parse data from ODK Central: https://docs.ropensci.org/ruODK/index.html
+
 - Open Data Kit R API (although has not been updated in 3 years): https://github.com/rapidsurveys/odkr
 
 - ODK R package (non-official): https://cran.r-project.org/web/packages/odk/index.html
@@ -64,6 +66,10 @@ Key sections:
   -  Using Stata: https://docs.surveycto.com/05-exporting-and-publishing-data/01-overview/11.using-stata.html
 
   - Integrating with Stata: https://docs.surveycto.com/05-exporting-and-publishing-data/02-exporting-data-with-surveycto-desktop/06.using-stata.html
+
+  - `scto` Stata package: https://github.com/surveycto/stata-scto
+
+  - `rsurveycto` R package: https://www.surveycto.com/analysis-reporting/survey-data-in-r-using-the-rsurveycto-package/
 
 - IPA has several repositories and other resources relevant to SurveyCTO. See https://github.com/orgs/PovertyAction/repositories for all IPA repositories. A few of the SurveyCTO-specific items:
 
