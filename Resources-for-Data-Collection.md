@@ -47,6 +47,8 @@ Key sections:
 
 - `ruODK' R client to access and parse data from ODK Central: https://docs.ropensci.org/ruODK/index.html
 
+- Statistics for Sustainable Development blog post on [programming with ODK](https://stats4sd.org/blog/64), "How to get data out of ODK by writing code": https://stats4sd.org/blog/64
+
 - Open Data Kit R API (although has not been updated in 3 years): https://github.com/rapidsurveys/odkr
 
 - ODK R package (non-official): https://cran.r-project.org/web/packages/odk/index.html
