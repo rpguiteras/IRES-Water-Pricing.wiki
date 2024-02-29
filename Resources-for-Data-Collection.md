@@ -5,25 +5,56 @@ Home page: https://dimewiki.worldbank.org/Main_Page
 
 Complete Handbook as PDF: Bjarkefur, Kristoffer; Cardoso de Andrade, Luiza; Daniels, Benjamin; Jones, Maria Ruth. 2021. Development Research in Practice: The DIME Analytics Data Handbook. Washington, DC: World Bank. http://hdl.handle.net/10986/35594. License: CC BY 3.0 IGO. [WB-DIME-Data-Handbook.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14449619/WB-DIME-Data-Handbook.pdf)
 
+Github version of Handbook: https://worldbank.github.io/dime-data-handbook/
+
 Key sections:
 
 - Primary data collection: https://dimewiki.worldbank.org/Primary_Data_Collection
-
-  - Computer-Assisted Personal Interviews (CAPI): https://dimewiki.worldbank.org/Computer-Assisted_Personal_Interviews_(CAPI)
 
   - Questionnaire Design: https://dimewiki.worldbank.org/Questionnaire_Design
 
     > <img width="503" alt="Questionnaire" src="https://github.com/rpguiteras/IRES-Water-Pricing/assets/6721815/525bdee2-a684-4405-a576-a9abd9e5d49f">
 
-  - `iefieldkit` Stata tools for primary data collection: 
+  - Computer-Assisted Personal Interviews (CAPI): https://dimewiki.worldbank.org/Computer-Assisted_Personal_Interviews_(CAPI)
 
-    - Webpage: https://dimewiki.worldbank.org/Iefieldkit
+    - Hardware recommendations: https://dimewiki.worldbank.org/Computer-Assisted_Personal_Interviews_(CAPI)#Hardware
 
-    - Github site: https://github.com/worldbank/iefieldkit/
+    - Software comparison: https://dimewiki.worldbank.org/Computer-Assisted_Personal_Interviews_(CAPI)#Software
 
-  - SurveyCTO coding practices: https://dimewiki.worldbank.org/SurveyCTO_Coding_Practices
+    - Questionnaire Programming: https://dimewiki.worldbank.org/Questionnaire_Programming
+
+      - Presentation on programming an electronic survey: https://osf.io/z45uw
+
+      - Specific workflow using SurveyCTO: https://dimewiki.worldbank.org/SurveyCTO_Programming
+
+      - Excerpt of Handbook on advantages of tablet-based surveys: https://worldbank.github.io/dime-data-handbook/acquisition.html#using-electronic-survey-features-to-enhance-data-quality
+
+    - `iefieldkit` Stata tools for primary data collection: 
+
+      - Webpage: https://dimewiki.worldbank.org/Iefieldkit
+
+      - Github site: https://github.com/worldbank/iefieldkit/
+
+    - SurveyCTO coding practices: https://dimewiki.worldbank.org/SurveyCTO_Coding_Practices
 
   - Field management: https://dimewiki.worldbank.org/Questionnaire_Design
 
 # OpenDataKit 
 
+- ODK documentation: https://docs.getodk.org/
+
+  - See especially "Getting Started" page, which links to information on how to set up your own free server: https://docs.getodk.org/getting-started/
+
+- Open Data Kit R API (although has not been updated in 3 years): https://github.com/rapidsurveys/odkr
+
+- ODK R package (non-official): https://cran.r-project.org/web/packages/odk/index.html
+
+- ODK Stata package `odkmeta` (from IPA): "Create a do-file to import ODK data", https://github.com/PovertyAction/odkmeta
+
+# SurveyCTO
+
+- IPA repositories:
+
+  - [SurveyCTO templates](https://github.com/PovertyAction/SurveyCTO-Templates): https://github.com/PovertyAction/SurveyCTO-Templates
+
+  - [ipacheckscto](https://github.com/PovertyAction/ipacheckscto): "Stata command for checking best practices in a SurveyCTO xlsform", https://github.com/PovertyAction/ipacheckscto
