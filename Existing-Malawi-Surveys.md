@@ -8,3 +8,13 @@ Malawi, 2019 - 2020, National Statistical Office (NSO)
 https://microdata.worldbank.org/index.php/catalog/3818
 
 "Previous rounds of the IHS program have been implemented every 6-7 years, but starting with the IHS4 2016/17 round of data collection, the upcoming IHS rounds will be fielded every 3 years as in line with the NSO vision of collecting poverty data on a more frequent basis." _(So there should be a Sixth Round coming soon?)_
+
+Hence, the IHS5 strata are composed of 32 districts in Malawi.
+
+A stratified two-stage sample design was used for the IHS5.
+
+Note: Detailed sample design information is presented in the "Fifth Integrated Household Survey 2019-2020, Basic Information Document" document.
+
+> 12,288 households from 768 Enumeration Areas were selected. Due to COVID-19, 51 Enumeration Areas were unable to be visited at the end of the 12-month fieldwork period. Due to this, the final response rate was 93 percent.
+
+_(So about 11,400 HH in 717 EAs)_
