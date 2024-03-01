@@ -45,7 +45,7 @@ Key sections:
 
   - See especially "Getting Started" page, which links to information on how to set up your own free server: https://docs.getodk.org/getting-started/
 
-- `ruODK' R client to access and parse data from ODK Central: https://docs.ropensci.org/ruODK/index.html
+- `ruODK` R client to access and parse data from ODK Central: https://docs.ropensci.org/ruODK/index.html
 
 - Statistics for Sustainable Development blog post on [programming with ODK](https://stats4sd.org/blog/64), "How to get data out of ODK by writing code": https://stats4sd.org/blog/64
 
