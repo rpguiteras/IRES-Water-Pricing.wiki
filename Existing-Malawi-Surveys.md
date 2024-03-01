@@ -111,3 +111,24 @@ Several questions on water sources, treatment, toilet facilities. See Appendix E
 
 [Malawi MIS 2017 - Report and Questionnaires.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14463668/Malawi.MIS.2017.-.Report.and.Questionnaires.pdf)
 
+
+# Malawi Multiple Indicator Cluster Survey (MICS)
+
+1995, 2006, 2013-14, 2019-20
+
+2019-20
+
+25,000 HH
+
+[Malawi MICS 2019-20 - Report.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14463997/Malawi.MICS.2019-20.-.Report.pdf)
+
+
+Wealth index. Basically using DHS methodology. See pg. 33 of Report.
+
+Water Quality Testing -- test household and source. About 3,200 HH and sources.
+
+WQT Questionnaire in Report
+
+Basic water source, treatment, toilet facility, handwashing questions.
+
+"Main source" only.
