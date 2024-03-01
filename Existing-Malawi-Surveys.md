@@ -21,3 +21,13 @@ Survey forms, reports, technical documents, enumerator manuals
 
 https://microdata.worldbank.org/index.php/catalog/3818/related-materials
 
+[Malawi IHS5 2019-20 - HH Questionnaire.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14463565/Malawi.IHS5.2019-20.-.HH.Questionnaire.pdf)
+
+Basic water and sanitation questions in Module F, Housing, of HH Questionnaire
+
+[Malawi IHS5 2019-20 - Basic Information Document.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14463562/Malawi.IHS5.2019-20.-.Basic.Information.Document.pdf)
+
+[Malawi IHS5 2019-20 - Report.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14463563/Malawi.IHS5.2019-20.-.Report.pdf)
+
+[Malawi IHS5 2019-20 - Poverty Report.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14463564/Malawi.IHS5.2019-20.-.Poverty.Report.pdf)
+
