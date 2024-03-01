@@ -5,6 +5,8 @@ LSMS, DHS, MICS ask about main water source, not multiple water sources.
 
 Some discussion of spending but not much detail on pricing.
 
+Should ask DHS for 2024 survey forms, wealth index method for comparability.
+
 # LSMS
 
 Fifth Integrated Household Survey 2019-2020
