@@ -39,6 +39,43 @@ A few questions on governance of communal resources, including water bodies.
 
 ## Demographic and Health Survey (DHS)
 
+### DHS-VIII (2024)
+
+https://dhsprogram.com/methodology/survey/survey-display-592.cfm
+
+Ongoing, March - June 2024.
+
+23,760 HH.
+
+No reports or survey forms found online (March 1, 2024)
+
+### DHS-VII (2015-16)
+
+https://dhsprogram.com/methodology/survey/survey-display-483.cfm
+
+26,361 HH. Basic questions on water sources, treatment, toilet facilities.
+
+> Improved sources of drinking water
+> Include piped water, public taps, standpipes, tube wells, boreholes, protected
+dug wells and springs, and rainwater. Because the quality of bottled water is
+unknown, households that use bottled water for drinking are classified as
+using an improved source only if their water source for cooking and hand
+washing comes from an improved source.
+
+![image](https://github.com/rpguiteras/IRES-Water-Pricing/assets/6721815/63ec975f-27b0-406e-8145-ccc853dd7520)
+
+
+> Improved toilet facilities
+> Include any non-shared toilet of the following types: flush/pour flush toilets to
+piped sewer systems, septic tanks, and pit latrines; ventilated improved pit
+(VIP) latrines; pit latrines with slabs; and composting toilets.
+
+![image](https://github.com/rpguiteras/IRES-Water-Pricing/assets/6721815/c39369a4-cfbb-4c71-9848-30cfedef7878)
+
+
+
+
+
 ## Malawi Malaria Indicator Survey (MMIS)
 
 2012, 2017
@@ -46,5 +83,6 @@ A few questions on governance of communal resources, including water bodies.
 2017: 150 clusters (enumeration areas), 60 urban, 90 rural. 25 households per EA, 3,750 HH total.
 
 Several questions on water sources, treatment, toilet facilities. See Appendix E for questionnaire.
+
 [Malawi MIS 2017 - Report and Questionnaires.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14463668/Malawi.MIS.2017.-.Report.and.Questionnaires.pdf)
 
