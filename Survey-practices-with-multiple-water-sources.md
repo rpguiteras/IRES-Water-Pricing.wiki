@@ -6,4 +6,9 @@ Elliott, M., Foster, T., MacDonald, M. C., Harris, A. R., Schwab, K. J., & Hadwe
 
 # Survey Instruments
 
+Core questions on drinking water, sanitation and hygiene for household surveys: 2018 update. New York: United Nations Children’s Fund (UNICEF) and World Health Organization, 2018. 
+
+[JMP-2018-core-questions-for-household-surveys.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14466212/JMP-2018-core-questions-for-household-surveys.pdf)
+
+
 World Health Organization & United Nations Children’s Fund (UNICEF). (2018). Core questions and indicators for monitoring WASH in health care facilities in the Sustainable Development Goals. World Health Organization. https://iris.who.int/handle/10665/275783
