@@ -55,6 +55,8 @@ https://dhsprogram.com/methodology/survey/survey-display-483.cfm
 
 26,361 HH. 
 
+[Malawi DHS-VII 2015-16 - Report and Questionnaires.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14464300/Malawi.DHS-VII.2015-16.-.Report.and.Questionnaires.pdf)
+
 Relevant tables:
 
 ~~~~
@@ -68,6 +70,8 @@ Table 2.7 Hand washing
 ~~~~
 
 Wealth index
+
+Described generally, did not find specifics on questions used or PCA weights.
 
 > Households are given scores based on the number and kinds of consumer
 goods they own, ranging from a television to a bicycle or car, and housing
