@@ -55,9 +55,19 @@ https://dhsprogram.com/methodology/survey/survey-display-483.cfm
 
 26,361 HH. 
 
-Wealth index
+Relevant tables:
 
-> Wealth index
+~~~~
+Table 2.1 Household drinking water
+Table 2.2 Availability of water
+Table 2.3 Household sanitation facilities
+Table 2.4 Household characteristics
+Table 2.5 Wealth quintiles
+Table 2.6 Household possessions
+Table 2.7 Hand washing
+~~~~
+
+Wealth index
 
 > Households are given scores based on the number and kinds of consumer
 goods they own, ranging from a television to a bicycle or car, and housing
