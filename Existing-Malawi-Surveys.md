@@ -53,7 +53,22 @@ No reports or survey forms found online (March 1, 2024)
 
 https://dhsprogram.com/methodology/survey/survey-display-483.cfm
 
-26,361 HH. Basic questions on water sources, treatment, toilet facilities.
+26,361 HH. 
+
+Wealth index
+
+> Wealth index
+
+> Households are given scores based on the number and kinds of consumer
+goods they own, ranging from a television to a bicycle or car, and housing
+characteristics such as source of drinking water, toilet facilities, and flooring
+materials. These scores are derived with principal component analysis.
+National wealth quintiles are compiled by assigning the household score to
+each usual (de jure) household member, ranking each person in the
+household population by their score, and then dividing the distribution into five
+equal categories, each with 20% of the population.
+
+Basic questions on water sources, treatment, toilet facilities.
 
 > Improved sources of drinking water
 > Include piped water, public taps, standpipes, tube wells, boreholes, protected
