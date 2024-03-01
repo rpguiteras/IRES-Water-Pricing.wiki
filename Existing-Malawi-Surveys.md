@@ -35,3 +35,16 @@ A few questions on governance of communal resources, including water bodies.
 
 [Malawi IHS5 2019-20 - Poverty Report.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14463564/Malawi.IHS5.2019-20.-.Poverty.Report.pdf)
 
+# DHS
+
+## Demographic and Health Survey (DHS)
+
+## Malawi Malaria Indicator Survey (MMIS)
+
+2012, 2017
+
+2017: 150 clusters (enumeration areas), 60 urban, 90 rural. 25 households per EA, 3,750 HH total.
+
+Several questions on water sources, treatment, toilet facilities. See Appendix E for questionnaire.
+[Malawi MIS 2017 - Report and Questionnaires.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14463668/Malawi.MIS.2017.-.Report.and.Questionnaires.pdf)
+
