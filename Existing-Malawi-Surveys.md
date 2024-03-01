@@ -25,6 +25,10 @@ https://microdata.worldbank.org/index.php/catalog/3818/related-materials
 
 Basic water and sanitation questions in Module F, Housing, of HH Questionnaire
 
+[Malawi IHS5 2019-20 - Community Questionnaire.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14463596/Malawi.IHS5.2019-20.-.Community.Questionnaire.pdf)
+
+A few questions on governance of communal resources, including water bodies.
+
 [Malawi IHS5 2019-20 - Basic Information Document.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14463562/Malawi.IHS5.2019-20.-.Basic.Information.Document.pdf)
 
 [Malawi IHS5 2019-20 - Report.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14463563/Malawi.IHS5.2019-20.-.Report.pdf)
