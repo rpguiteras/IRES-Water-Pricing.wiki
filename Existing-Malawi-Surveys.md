@@ -1,4 +1,10 @@
 
+# General notes on Surveys
+
+LSMS, DHS, MICS ask about main water source, not multiple water sources.
+
+Some discussion of spending but not much detail on pricing.
+
 # LSMS
 
 Fifth Integrated Household Survey 2019-2020
