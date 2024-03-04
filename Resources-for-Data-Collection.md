@@ -61,6 +61,12 @@ Key sections:
 
   - https://github.com/PovertyAction/transcribe_survey
 
+- Free options from Amazon AWS:
+
+  - [12 months free](https://aws.amazon.com/free/?nc2=h_ql_pr_ft&all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=tier%2312monthsfree&awsf.Free%20Tier%20Categories=*all)
+
+  - [Always free](https://aws.amazon.com/free/?nc2=h_ql_pr_ft&all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=tier%23always-free&awsf.Free%20Tier%20Categories=*all)
+
 # SurveyCTO
 
 - SurveyCTO docs: https://docs.surveycto.com/
