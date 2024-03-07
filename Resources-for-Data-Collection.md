@@ -83,7 +83,13 @@ Key sections:
 
 # SurveyCTO
 
+SurveyCTO seems to be the IPA default so most of IPA's templates, etc., are for SurveyCTO.
+
 - Free, limited "community subscription": https://www.surveycto.com/community-contract/
+
+> Community subscriptions come with all the features of the paid subscription plan while providing just the right limits for your “sandbox”: unlimited users and devices, 1 team, 10 forms, 200 submissions per month, and 200 MB of storage.
+
+> Subscribers can create and deploy forms, monitor and explore data in seconds with our built-in Data Explorer, use features like automated quality checks, and test our APIs and integrations with external software. They can access an extensive suite of help documentation and sample forms, and utilize the SurveyCTO Support Center for additional peer support.
 
 - SurveyCTO docs: https://docs.surveycto.com/
 
