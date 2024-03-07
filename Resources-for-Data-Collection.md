@@ -5,6 +5,14 @@ Good general advice on CAPI, including a comparison of SurveyCTO vs ODK (see Tab
 
 https://www.povertyactionlab.org/resource/survey-programming
 
+# IPA recommendations
+
+Public resources: [SurveyCTO vs. ODK](https://www.surveycto.com/product/surveycto-vs-odk/), [What Android device should you buy?](https://support.surveycto.com/hc/en-us/articles/360000151988-What-Android-device-should-you-buy). Generally speaking, [ODK Docs](https://docs.getodk.org/) or [SurveyCTO Docs](https://docs.surveycto.com/) cover what we need. We also have some public Stata programs we have built for SurveyCTO data, such as the [Data Management System](https://github.com/PovertyAction/high-frequency-checks) which you can learn easily through our [Wiki exercise](https://github.com/PovertyAction/high-frequency-checks/wiki/Exercise). 
+
+We do ask all staff to kick off with [SurveyCTO's own very basic training](https://support.surveycto.com/hc/en-us/articles/1500003200661-Learn-SurveyCTO-through-our-free-course) 
+
+On SurveyCTO programming best practices, we also tend to point people to public resources, like the [SurveyCTO docs](https://docs.surveycto.com/02-designing-forms/01-core-concepts/) and [IPA's GitHub](https://github.com/PovertyAction/SurveyCTO-Templates). We will be posting new SurveyCTO templates on our GitHub in the next few months as well.
+
 # World Bank DIME Wiki
 
 Home page: https://dimewiki.worldbank.org/Main_Page
