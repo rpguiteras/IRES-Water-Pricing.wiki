@@ -22,3 +22,30 @@ Key sections:
 
   - Field management: https://dimewiki.worldbank.org/Questionnaire_Design
 
+
+
+# JPAL
+
+Lots of material at [the JPAL Research Resources page](https://www.povertyactionlab.org/research-resources):
+
+https://www.povertyactionlab.org/research-resources?view=toc
+
+See especially Section 4, Research Design, and Section 5, Data Collection, in particular
+
+[4.1 Introduction to measurement and indicators](https://www.povertyactionlab.org/resource/introduction-measurement-and-indicators)
+
+[4.2 Survey design](https://www.povertyactionlab.org/resource/survey-design)
+
+[5.1 Survey programming](https://www.povertyactionlab.org/resource/survey-programming)
+
+[5.2 Data quality checks](https://www.povertyactionlab.org/resource/data-quality-checks)
+
+[5.3 Survey logistics](https://www.povertyactionlab.org/resource/survey-logistics)
+
+[5.4 Surveyor hiring and training](https://www.povertyactionlab.org/resource/surveyor-hiring-and-training)
+
+[5.5 Field team management](https://www.povertyactionlab.org/resource/field-team-management)
+
+[5.6 Working with a third-party survey firm](https://www.povertyactionlab.org/resource/working-third-party-survey-firm)
+
+[5.7 Questionnaire piloting](https://www.povertyactionlab.org/resource/questionnaire-piloting)
