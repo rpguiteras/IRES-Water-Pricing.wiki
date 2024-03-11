@@ -55,6 +55,10 @@ Key sections:
 
 # OpenDataKit 
 
+- Ayse Ercumen notes on ODK: 
+[Ayse Ercumen ODK Manuals.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/14558783/Ayse.Ercumen.ODK.Manuals.pdf)
+
+
 - ODK documentation: https://docs.getodk.org/
 
   - See especially "Getting Started" page, which links to information on how to set up your own free server: https://docs.getodk.org/getting-started/
