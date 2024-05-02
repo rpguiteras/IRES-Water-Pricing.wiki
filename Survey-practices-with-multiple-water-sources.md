@@ -1,3 +1,19 @@
+# Economics papers
+
+Cook, J., P. Kimuyu, and D. Whittington (2016), The costs of coping with poor water supply in rural Kenya, Water Resour. Res., 52, 841–859, doi:10.1002/2015WR017468.
+
+[Cook et al 2016 WRR.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/15193133/Cook.et.al.2016.WRR.pdf)
+
+Wagner, J., Cook, J. & Kimuyu, P. Household Demand for Water in Rural Kenya. Environ Resource Econ 74, 1563–1584 (2019). https://doi.org/10.1007/s10640-019-00380-5
+
+[Wagner et al 2019 ERE rural Kenya water demand.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/15193167/Wagner.et.al.2019.ERE.rural.Kenya.water.demand.pdf)
+
+Survey for Kenya papers
+
+[Water Sourcing Questionnaire final 2013.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/15193135/Water.Sourcing.Questionnaire.final.2013.pdf)
+
+
+
 # Review papers
 
 Daly, S. W., Lowe, J., Hornsby, G. M., & Harris, A. R. (2021). Multiple water source use in low- and middle-income countries: A systematic review. Journal of Water and Health, 19(3), 370–392. https://doi.org/10.2166/wh.2021.205
