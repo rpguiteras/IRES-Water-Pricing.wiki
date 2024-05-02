@@ -1,5 +1,7 @@
 # Economics papers
 
+## Joe Cook Kenya papers
+
 Cook, J., P. Kimuyu, and D. Whittington (2016), The costs of coping with poor water supply in rural Kenya, Water Resour. Res., 52, 841–859, doi:10.1002/2015WR017468.
 
 [Cook et al 2016 WRR.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/15193133/Cook.et.al.2016.WRR.pdf)
@@ -12,7 +14,14 @@ Survey for Kenya papers
 
 [Water Sourcing Questionnaire final 2013.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/15193135/Water.Sourcing.Questionnaire.final.2013.pdf)
 
+## Marc Jeuland survey instruments 
 
+
+[Andhra Pradesh Round 2 Survey Final.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/15193393/Andhra.Pradesh.Round.2.Survey.Final.pdf)
+
+[Cambodia Full Survey English Round 1 H2S 2012.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/15193394/Cambodia.Full.Survey.English.Round.1.H2S.2012.pdf)
+
+[Cambodia Full Survey English Round 2 H2S.pdf](https://github.com/rpguiteras/IRES-Water-Pricing/files/15193395/Cambodia.Full.Survey.English.Round.2.H2S.pdf)
 
 # Review papers
 
